@@ -1,1 +1,1 @@
-Welcome to the CgvWiki wiki!
+这是清华大学软件学院 Cgv 研究所构建的公共 wiki，用来集成各种相关文档。
