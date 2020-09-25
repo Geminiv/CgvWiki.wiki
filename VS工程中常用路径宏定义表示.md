@@ -9,12 +9,12 @@
 
 *例如D:\CGV兼职\task_002\R_Tree\\*
 
-![宏配置_p001](https://github.com/Geminiv/CgvWiki/blob/master/VS%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84%E5%AE%8F%E9%85%8D%E7%BD%AE/%E5%AE%8F%E9%85%8D%E7%BD%AE_p001.png)
+![](https://github.com/Geminiv/CgvWiki/blob/master/VS%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84%E5%AE%8F%E9%85%8D%E7%BD%AE/%E5%AE%8F%E9%85%8D%E7%BD%AE_p001.png)
 
 **2.$(ProjectDir) 表示 xxx.vcxproj所在的目录**
 *例如：D:\CGV兼职\Task_002\R_Tree\\*
 
-![微信截图_20200922214422](C:\Users\86138\Desktop\微信截图_20200922214422.png)
+![](https://github.com/Geminiv/CgvWiki/blob/master/VS%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84%E5%AE%8F%E9%85%8D%E7%BD%AE/%E5%AE%8F%E9%85%8D%E7%BD%AE_p002.png)
 
 **3.$(ProjectName) 代表具体的project 名称,例如一个解决方案下，每一个工程都有各自的名称**
 
@@ -26,8 +26,8 @@
 
 **5.查看 宏定义 每一项输入 编辑都可以查看所有的已定义宏**
 
-![微信截图_20200922214726](C:\Users\86138\Desktop\微信截图_20200922214726.png)
+![](https://github.com/Geminiv/CgvWiki/blob/master/VS%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84%E5%AE%8F%E9%85%8D%E7%BD%AE/%E5%AE%8F%E9%85%8D%E7%BD%AE_p003.png)
 
 **6.在工程中预定义宏如下图：**
 
-![微信截图_20200922213836](C:\Users\86138\Desktop\微信截图_20200922213836.png)
+![](https://github.com/Geminiv/CgvWiki/blob/master/VS%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84%E5%AE%8F%E9%85%8D%E7%BD%AE/%E5%AE%8F%E9%85%8D%E7%BD%AE_p004.png)
