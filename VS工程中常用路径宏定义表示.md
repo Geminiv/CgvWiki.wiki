@@ -5,7 +5,7 @@
 
 ### VS IDE中常用路径表示：
 
-**1.$(SolutionDir) 即解决方案配置文件 xxx.sln所在的目录**
+** 1.$(SolutionDir) 即解决方案配置文件 xxx.sln所在的目录 **
 
 * 例如D:\CGV兼职\task_002\R_Tree\ *
 
