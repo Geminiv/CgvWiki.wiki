@@ -7,7 +7,7 @@
 
 **1.$(SolutionDir) 即解决方案配置文件 xxx.sln所在的目录**
 
-*例如D:\CGV兼职\task_002\R_Tree\*
+* 例如D:\CGV兼职\task_002\R_Tree\ *
 
 ![微信截图_20200922213942](https://github.com/Geminiv/CgvWiki/blob/master/VS%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84%E5%AE%8F%E9%85%8D%E7%BD%AE/%E5%AE%8F%E9%85%8D%E7%BD%AE_p001.png)
 
